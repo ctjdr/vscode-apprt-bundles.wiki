@@ -1,2 +1,2 @@
-* Create Bundle index on startup
+* Create bundle index on startup
 
