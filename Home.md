@@ -14,3 +14,4 @@ These are some ideas for additional functions for this extension:
     * provide action "Create implementation"
 * Find references - For a component providing an interface, find all references (provides, providing) to it in workspace
 * Code Completion for service interface names, when you type "providing..."
+* Load manifest.json from remote source (demos.xyz.de, vm1114.xyz.de).
