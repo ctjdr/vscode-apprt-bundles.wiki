@@ -30,6 +30,7 @@ Every component reference (`"providing"`) gets a CodeLense marker:
 [VS Code extension point](https://code.visualstudio.com/api/extension-guides/command)
 
 ## Custom views
+
 * Bundle list browser
 ** Display name and maybe version
 ** Navigate to bundle on (double)click
