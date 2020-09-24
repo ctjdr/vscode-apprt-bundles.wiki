@@ -1,3 +1,0 @@
-# Developer Pages
-
-## Implementation ideas
