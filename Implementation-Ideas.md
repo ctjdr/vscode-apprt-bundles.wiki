@@ -1,5 +1,3 @@
-# Implementation Ideas
-
 These are some ideas for additional functions for this extension.
 
 ## CodeLense
