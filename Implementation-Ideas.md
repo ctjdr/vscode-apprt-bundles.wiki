@@ -3,10 +3,11 @@ These are some ideas for additional functions for this extension.
 ## CodeLense
 [VS Code extension point](https://code.visualstudio.com/api/language-extensions/programmatic-language-features#codelens-show-actionable-context-information-within-source-code)
 
-Every component reference (`"providing"`) gets a CodeLense marker:
-
-* "Preview": On click, a peek preview of the referenced component is displayed (if available in workspace).
-* "Jump to": On click, the manifest.json file defining the component is opened (if available in workspace)
+* Service interface name lenses, opening list of links if multiple, otherwise direct link
+  * CodeLense 1: "12 services": Link above "providing" line
+  * CodeLense 2: "5 other references": Link above "providing" line
+  * CodeLense 3: "12 other services": Link above "provides" line
+  * CodeLense 4: "5 references": Link above "provides" line
 
 ## Diagnostics
 [VS Code extension point](https://code.visualstudio.com/api/language-extensions/programmatic-language-features#provide-diagnostics)
@@ -17,7 +18,7 @@ Every component reference (`"providing"`) gets a CodeLense marker:
 ## Find references 
 [VS Code extension point](https://code.visualstudio.com/api/language-extensions/programmatic-language-features#find-all-references-to-a-symbol)
 
-* Find references - For a component providing an interface, find all references (_provides_, -> _providing_) to it in workspace.
+* For a service interface name (no matter if used in "providing" or "provides"), show all references to it. That means all "provides" and "providing" properties that use that interface name
 
 ## Code completion
 [VS Code extension point](https://code.visualstudio.com/api/language-extensions/programmatic-language-features#show-code-completion-proposals)
@@ -32,8 +33,6 @@ Every component reference (`"providing"`) gets a CodeLense marker:
 ## Custom views
 [VS Code extension point](https://code.visualstudio.com/api/extension-guides/tree-view)
 
-
-***
 * Bundle list browser
   * Display name and maybe version
   * Navigate to bundle on (double)click
@@ -47,6 +46,3 @@ Every component reference (`"providing"`) gets a CodeLense marker:
 
 ## General
 * Load manifest.json from remote source (demos.xyz.de, vm1114.xyz.de).
-***
-
-***
