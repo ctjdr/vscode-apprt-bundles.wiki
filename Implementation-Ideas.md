@@ -1,6 +1,6 @@
 These are some ideas for additional functions for this extension.
 
-## CodeLense
+## CodeLense (DONE)
 [VS Code extension point](https://code.visualstudio.com/api/language-extensions/programmatic-language-features#codelens-show-actionable-context-information-within-source-code)
 
 * Service interface name lenses, opening list of links if multiple, otherwise direct link
@@ -15,12 +15,12 @@ These are some ideas for additional functions for this extension.
 * Report _problem_ on missing `impl` file for a component.
   * Is it possible to identify impl file?
 
-## Find references 
+## Find references (DONE)
 [VS Code extension point](https://code.visualstudio.com/api/language-extensions/programmatic-language-features#find-all-references-to-a-symbol)
 
 * For a service interface name (no matter if used in "providing" or "provides"), show all references to it. That means all "provides" and "providing" properties that use that interface name
 
-## Code completion
+## Code completion (DONE)
 [VS Code extension point](https://code.visualstudio.com/api/language-extensions/programmatic-language-features#show-code-completion-proposals)
 
 * List service interface names, when you type `"providing"`value.
