@@ -38,7 +38,7 @@ These are some ideas for additional functions for this extension.
 ## Unknown extension point (DONE)
 * Go to bundle: Input Field with suggest. Type "map-v" to get "map-view" suggested and jump to it.
 
-## Enable/disable manifest.json schema validation
+## Enable/disable manifest.json schema validation (DONE)
 
 If you are stressed out by manifest.json schema support, you should be able to turn it off.
 
