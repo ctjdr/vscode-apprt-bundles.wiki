@@ -24,7 +24,7 @@ These are some ideas for additional functions for this extension.
 
 * Action "Create implementation" for a component with missing _impl_.
 
-## Custom views
+## Custom views (DOING)
 [VS Code extension point](https://code.visualstudio.com/api/extension-guides/tree-view)
 
 * Bundle list browser
@@ -35,7 +35,7 @@ These are some ideas for additional functions for this extension.
     * Source: workspace, remote instance, ...
     * Product name: mup.upps, sdi
 
-## Unknown extension point (DOING)
+## Unknown extension point (DONE)
 * Go to bundle: Input Field with suggest. Type "map-v" to get "map-view" suggested and jump to it.
 
 ## Enable/disable manifest.json schema validation
